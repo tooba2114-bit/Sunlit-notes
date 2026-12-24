@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunlit Notes — 2027 Letters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-decor" aria-hidden="true">
+    <span class="sparkle s1">✦</span>
+    <span class="sparkle s2">❀</span>
+    <span class="sparkle s3">✦</span>
+    <span class="sparkle s4">✿</span>
+    <span class="sparkle s5">✦</span>
+  </div>
+
+  <!-- 1. Welcome Screen -->
+  <section id="welcome-screen" class="screen active">
+    <article class="welcome-card scrapbook-sheet">
+      <span class="tape tape-top" aria-hidden="true"></span>
+      <div class="card-seal" aria-hidden="true">❀</div>
+      <p class="eyebrow">A year kept safe for you</p>
+      <h1 class="hero-title">Happy New Year <span>2027</span></h1>
+      <div class="wish-divider" aria-hidden="true"></div>
+
+      <div class="hero-message">
+        <p>
+          Kuch dostiyan shor nahi kartin, bas sukoon ban jati hain — waqt guzar jata hai, par kuch log aur unki duaayein hamesha saath rehti hain. Tum meri zindagi ka woh hissa ho jiske saath khamoshi bhi bhari nahi lagti, jahan samjhaane ki zaroorat nahi parti aur jahan har baat mein ek apna-pan hota hai.
+        </p>
+        <p>
+          Pichla saal tumhare liye aasan nahi tha. Kitni raatein tumne muskurate hue guzarin jab andar sab toota hua tha, kitni baar tumne khud ko peeche rakha taake baaki log theek rahein, aur kitni aazmaishein tumne akelay jhelin jin ka shor kisi ko sunai nahi diya. Shayad duniya ne tumhari thakan nahi dekhi, par main ne dekha hai ke tum ne haar nahi maani.
+        </p>
+        <p>
+          2027 ke liye meri bas yahi dua hai ke yeh saal tumhare haathon mein woh sukoon rakhe jiske tum kab se muntazir thin — aisi subhein jo bojh na hon, aise rishte jo tumhein chheenay nahi balkay sambhalein, aur aisi kamyabiyan jin par tum khud ko dekh kar fakhr se keh sako ke &ldquo;haan, yeh main ne kiya hai.&rdquo;
+        </p>
+        <p>
+          Is saal ke har mahine ke liye maine tumhare liye ek letter rakha hai, aur har letter sirf usi mahine open hoga jab uska waqt aayega. Meri bas itni si nasiyat hai ke har cheez ko zabardasti samajhne ya khud par bojh dalne ki aadat thori kam kar dena — jo waqt aaye, usay waqt par jeena seekho, aur apni khushi ko kisi ke faislay ka mohtaaj mat banana.
+        </p>
+      </div>
+
+      <button id="open-vault-btn" class="primary-btn" type="button">
+        Open With Care
+      </button>
+    </article>
+  </section>
+
+  <!-- 2. 12-Month Vault Screen -->
+  <section id="vault-screen" class="screen">
+    <header class="vault-header">
+      <h2 id="secret-trigger" title="2027 Letters">Sunlit Notes</h2>
+      <p class="subtitle">Har mahine ek naya letter — usi waqt khulega jab uska mahina aayega.</p>
+      <button id="back-to-welcome" class="text-btn" type="button">
+        ← Read New Year Wish
+      </button>
+    </header>
+
+    <main id="letters-grid" class="letters-grid" aria-live="polite"></main>
+
+    <footer class="vault-footer">
+      <p>Made with warmth &amp; friendship for 2027</p>
+    </footer>
+  </section>
+
+  <!-- 3. Letter Modal -->
+  <div id="letter-modal" class="modal-overlay" aria-hidden="true">
+    <div class="letter-paper" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="close-modal" class="close-btn" type="button" aria-label="Close letter">✕</button>
+      <div class="wax-seal-small" aria-hidden="true">❀</div>
+      <p id="modal-month" class="modal-month">January 2027</p>
+      <h3 id="modal-title" class="modal-title">Title</h3>
+      <div class="divider"></div>
+      <figure id="modal-photo-wrap" class="modal-photo-wrap" hidden>
+        <img id="modal-photo" src="" alt="" />
+      </figure>
+      <p id="modal-body" class="modal-body"></p>
+      <div class="extra-box">
+        <span class="extra-label">This Month's Note</span>
+        <p id="modal-extra" class="extra-text"></p>
+      </div>
+      <p id="modal-sign" class="modal-sign">— Always cheering for you</p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="letters.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
